@@ -93,13 +93,3 @@ This section explains how the website ensures security.
 
 #### **5.3. How is admin access secured?**
 - **Answer**: Admin login checks the `role` field in the `users` table to ensure only admins can access the control panel.
-
----
-
-### How to Use This Guide
-Follow the sections to understand:
-- How users and admins interact with the platform.
-- How the database stores and retrieves data.
-- The flow of actions across the website.
-
-For detailed implementation, refer to the individual PHP files for each feature. Let me know if this structure works for you!
