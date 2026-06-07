@@ -91,11 +91,3 @@ if ($conn) {
 
 3. Access `http://localhost/ecommerce/test_db.php` in your browser.
 4. Ensure the message **"Database connected successfully!"** is displayed.
-
----
-
-### Next Steps
-Once the database is set up:
-1. Move to the **Registration Page (`register.php`)** so users can create accounts.
-2. Build the **Login Page (`login.php`)** to authenticate users.
-3. Proceed to dynamic pages like `index.php`.
